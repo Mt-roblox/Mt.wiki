@@ -14,8 +14,9 @@ Here you can find all about Mt objects and their composition
 # MObject
 This class is the base class for all Mt objects.
 
-## Properties
-Strikethroughed properties are deprecated
+## Members
+Strikethroughed members are deprecated
+### Properties
 |          Property         |                                Description                                |                             Associated function                            |
 |:-------------------------:|:-------------------------------------------------------------------------:|:--------------------------------------------------------------------------:|
 |      `Name="object"`      |                                Object name.                               |                           `SetName(string name)`                           |
@@ -26,7 +27,7 @@ Strikethroughed properties are deprecated
 
 _**PROTIP:** Objects are just tables. To create a custom property, simply just run `MObject["propertyName"] = propertyValue`, and to call it run `MObject.propertyName`_
 
-## Functions
+### Functions
 |                Function                |                                Description                               |
 |:--------------------------------------:|:------------------------------------------------------------------------:|
 |         `Init(MObject parent)`         |                  Creates a new `MObject` and returns it.                 |
@@ -37,3 +38,8 @@ _**PROTIP:** Objects are just tables. To create a custom property, simply just r
 |       `SetParent(MObject parent)`      |                         Changes `MObject.Parent`.                        |
 | ~~`FindFirstChild(string childName)`~~ | Finds first child with `childName` in `MObject.Children` and returns it. |
 |            `PrintMembers()`            |  Used for testing, prints all properties', functions' and events' names. |
+
+### Events
+|    Event    |                   Description                   |
+|:-----------:|:-----------------------------------------------:|
+| `Destroyed` | Called right before running `MObject:Destroy()` |
