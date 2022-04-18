@@ -1,6 +1,6 @@
 Here you can find all about Mt objects and their composition
 
-### Inheritance tree
+## Inheritance tree
 - MObject
   - MRobloxInstance
   - MScreen
