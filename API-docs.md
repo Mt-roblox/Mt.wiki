@@ -7,8 +7,7 @@ Here you can find all about Mt objects and their composition
     - MWindowManager
   - MWidget
     - MWindow
-    - MWindowResizeRegion
-
+  - MWindowResizeRegion
 
 ***
 # MObject
