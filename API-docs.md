@@ -17,13 +17,14 @@ This class is the base class for all Mt objects.
 ## Members
 Strikethroughed members are deprecated
 ### Properties
-|          Property         |                                Description                                |                             Associated function                            |
-|:-------------------------:|:-------------------------------------------------------------------------:|:--------------------------------------------------------------------------:|
-|      `Name="object"`      |                                Object name.                               |                           `SetName(string name)`                           |
-| ~~`ClassName="MObject"`~~ |                               Object class.                               |                                                                            |
-|        `Parent={}`        | Object parent. To set the parent to nothing, run `MObject:SetParent({})`. |                         `SetParent(MObject parent)`                        |
-|       `Children={}`       |             List of objects that have the object as a parent.             |                                                                            |
-| ~~`BlockEvents=false`~~   | Blocks events from firing.                                                | Just change the property directly (`MObject.BlockEvents =  true or false`) |
+|          Property         |                                                  Description                                                 |                             Associated function                            |
+|:-------------------------:|:------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------:|
+|      `Name="object"`      |                                                 Object name.                                                 |                           `SetName(string name)`                           |
+| ~~`ClassName="MObject"`~~ |                                                 Object class.                                                |                                                                            |
+|         `OBJID=0`         | A number used to identify the object, so that the internal code doesn't have to compare tables all the time. |                                                                            |
+|        `Parent={}`        |                   Object parent. To set the parent to nothing, run `MObject:SetParent({})`.                  |                         `SetParent(MObject parent)`                        |
+|       `Children={}`       |                               List of objects that have the object as a parent.                              |                                                                            |
+|  ~~`BlockEvents=false`~~  |                                          Blocks events from firing.                                          | Just change the property directly (`MObject.BlockEvents =  true or false`) |
 
 _**PROTIP:** Objects are just tables. To create a custom property, simply just run `MObject["propertyName"] = propertyValue`, and to call it run `MObject.propertyName`_
 
