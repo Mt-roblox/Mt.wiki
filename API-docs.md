@@ -1,7 +1,7 @@
 Here you can find all about Mt objects and their composition
 
 ## Inheritance tree
-- MObject
+- [MObject](https://github.com/MatusGuy/Mt/wiki/API-docs#mobject)
   - MRobloxInstance
   - MScreen
     - MWindowManager
@@ -19,7 +19,7 @@ Strikethroughed members are deprecated
 |          Property         |                                                  Description                                                 |                             Associated function                            |
 |:-------------------------:|:------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------:|
 |      `Name="object"`      |                                                 Object name.                                                 |                           `SetName(string name)`                           |
-| ~~`ClassName="MObject"`~~ |                                                 Object class.                                                |                                                                            |
+| `ClassName="MObject"` |                                                 Object class.                                                |                                                                            |
 |         `OBJID=0`         | A number used to identify the object, so that the internal code doesn't have to compare tables all the time. |                                                                            |
 |        `Parent={}`        |                   Object parent. To set the parent to nothing, run `MObject:SetParent({})`.                  |                         `SetParent(MObject parent)`                        |
 |       `Children={}`       |                               List of objects that have the object as a parent.                              |                                                                            |
