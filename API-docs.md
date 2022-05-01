@@ -3,7 +3,7 @@ Here you can find all about Mt objects and their composition
 ## Hierarchy graph
 - [MObject](https://github.com/MatusGuy/Mt/wiki/API-docs#mobject)
   - [MRobloxInstance](https://github.com/MatusGuy/Mt/wiki/API-docs#mrobloxinstance)
-  - [MObject](https://github.com/MatusGuy/Mt/wiki/API-docs#mscreen)
+  - [MScreen](https://github.com/MatusGuy/Mt/wiki/API-docs#mscreen)
     - MWindowManager
   - MWidget
     - MWindow
