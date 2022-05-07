@@ -55,7 +55,7 @@ When a roblox object is used by an [MObject](https://github.com/MatusGuy/Mt/wiki
 
 # MScreen
 
-** Inherits from: [MObject](https://github.com/MatusGuy/Mt/wiki/API-docs#mobject)**
+**Inherits from: [MObject](https://github.com/MatusGuy/Mt/wiki/API-docs#mobject)**
 
 An MScreen is a place where you can put MWidgets.
 
