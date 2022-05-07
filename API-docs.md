@@ -69,9 +69,9 @@ local plr = game:GetService("Players").LocalPlayer -- get player
 
 local screen = MScreen:Init(plr) -- create MScreen and link that MScreen to the player
 
-local widget = MWidget:Init() -- create MWidget and add widget to screen
-widget:SetParent(screen)
-screen:AddWidget(widget)
+local widget = MWidget:Init() -- create widget
+widget:SetParent(screen) -- parent widget to screen
+screen:AddWidget(widget) -- add widget to screen
 ```
 
 ## Members
