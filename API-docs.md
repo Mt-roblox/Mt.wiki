@@ -45,14 +45,18 @@ _**PROTIP:** Objects are just tables. To create a custom property, simply just r
 | `Destroyed` | Called right before running `MObject:Destroy()` |
 
 # MRobloxInstance
-#### Inherits from: [MObject](https://github.com/MatusGuy/Mt/wiki/API-docs#mobject)
+
+**Inherits from: [MObject](https://github.com/MatusGuy/Mt/wiki/API-docs#mobject)**
+
 This object is still in its prototype phase.
 When a roblox object is used by an [MObject](https://github.com/MatusGuy/Mt/wiki/API-docs#mobject), an [MRobloxInstance](https://github.com/MatusGuy/Mt/wiki/API-docs#mrobloxinstance) is created. This Mt object creates a roblox object and adds two attributes:
 - MtOBJID *(The OBJID of the [MObject](https://github.com/MatusGuy/Mt/wiki/API-docs#mobject) that uses this roblox object)*
 - MtKEY
 
 # MScreen
-#### Inherits from: [MObject](https://github.com/MatusGuy/Mt/wiki/API-docs#mobject)
+
+** Inherits from: [MObject](https://github.com/MatusGuy/Mt/wiki/API-docs#mobject)**
+
 An MScreen is a place where you can put MWidgets.
 
 To create an MScreen and place widgets in it, create a LocalScript and follow this sample code:
