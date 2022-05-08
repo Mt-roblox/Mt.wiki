@@ -30,7 +30,7 @@ _**PROTIP:** Objects are just tables. To create a custom property, simply just r
 ### Functions
 |                Function                |                                Description                               |
 |:--------------------------------------:|:------------------------------------------------------------------------:|
-|         `Init(MObject parent={}):MObject`      |                  Creates a new `MObject` and returns it.                 |
+|         `Init(MObject parent={}): MObject`      |                  Creates a new `MObject` and returns it.                 |
 |       `FireEvent(Instance event)`      |         Fires an event applying the `MObject.BlockEvents` filter.        |
 |               `Destroy()`              |                           Destroys the object.                           |
 |              ~~`Clone():MObject`~~             |                     Clones the object and returns it.                    |
@@ -89,7 +89,7 @@ screen:AddWidget(widget) -- add widget to screen
 ### Functions
 |                            Function                            |                                              Description                                             |
 |:--------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------:|
-| `Init(Player plr=game.Players.LocalPlayer, MObject parent={})` | Creates and returns a new `MScreen` object. `plr` is the player that can see the GUI on that screen. |
+| `Init(Player plr=game.Players.LocalPlayer, MObject parent={}): MScreen` | Creates and returns a new `MScreen` object. `plr` is the player that can see the GUI on that screen. |
 |                     `SetName(string name)`                     |                       Changes names for the object and the screen's ScreenGui.                       |
 |                   `AddWidget(MWidget widget)`                  |                        Adds a widget to the screen so that it becomes visible.                       |
 |               ~~`RemoveWidget(MWidget widget)`~~               |                                   Removes a widget from the screen.                                  |
@@ -98,3 +98,7 @@ screen:AddWidget(widget) -- add widget to screen
 |                   `GetScreenWidth(): number`                   |                 Uses `MScreen:GetScreenSize()` to get the X value of the screen size.                |
 |                   `GetScreenHeight(): number`                  |                 Uses `MScreen:GetScreenSize()` to get the Y value of the screen size.                |
 |              `SetOverrideTopbar(boolean override)`             |                       Changes `MScreen.ScreenGui.IgnoreGuiInset` to `override`                       |
+
+## MWindowManager
+**Inherits from: [MScreen](https://github.com/Mt-roblox/Mt/wiki/API-docs#mscreen)**
+
