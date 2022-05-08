@@ -30,13 +30,13 @@ _**PROTIP:** Objects are just tables. To create a custom property, simply just r
 ### Functions
 |                Function                |                                Description                               |
 |:--------------------------------------:|:------------------------------------------------------------------------:|
-|         `Init(MObject parent={})`      |                  Creates a new `MObject` and returns it.                 |
+|         `Init(MObject parent={}):MObject`      |                  Creates a new `MObject` and returns it.                 |
 |       `FireEvent(Instance event)`      |         Fires an event applying the `MObject.BlockEvents` filter.        |
 |               `Destroy()`              |                           Destroys the object.                           |
-|              ~~`Clone()`~~             |                     Clones the object and returns it.                    |
+|              ~~`Clone():MObject`~~             |                     Clones the object and returns it.                    |
 |         `SetName(string name)`         |                          Changes `MObject.Name`.                         |
 |       `SetParent(MObject parent)`      |                         Changes `MObject.Parent`.                        |
-| ~~`FindFirstChild(string childName)`~~ | Finds first child with `childName` in `MObject.Children` and returns it. |
+| ~~`FindFirstChild(string childName):MObject`~~ | Finds first child with `childName` in `MObject.Children` and returns it. |
 |            `PrintMembers()`            |  Used for testing, prints all properties', functions' and events' names. |
 
 ### Events
