@@ -85,3 +85,5 @@ screen:AddWidget(widget) -- add widget to screen
 |      `Player=nil`     |                                            The player that can see the [MScreen](https://github.com/MatusGuy/Mt/wiki/API-docs#mscreen)                                           |                                            |
 |    `ScreenGui=nil`    |                                         The ScreenGui object used by the [MScreen](https://github.com/MatusGuy/Mt/wiki/API-docs#mscreen)                                         |                                            |
 |      `Widgets={}`     | List of all widget's OBJIDs in the [MScreen](https://github.com/MatusGuy/Mt/wiki/API-docs#mscreen). To get all the widget objects instead of OBJIDs, run `MScreen:GetWidgets()`. | `AddWidget(widget)`/`RemoveWidget(widget)` |
+
+### Functions
