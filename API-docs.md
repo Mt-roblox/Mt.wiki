@@ -18,19 +18,19 @@ Strikethroughed members are deprecated
 ### Properties
 |          Property         |                                                  Description                                                 |                             Associated function                            |
 |:-------------------------:|:------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------:|
-|      `Name="object"`      |                                                 Object name.                                                 |                           `SetName(string name)`                           |
-| `ClassName="MObject"` |                                                 Object class.                                                |                                                                            |
-|         `OBJID=0`         | A number used to identify the object, so that the internal code doesn't have to compare tables all the time. |                                                                            |
-|        `Parent={}`        |                   Object parent. To set the parent to nothing, run `MObject:SetParent({})`.                  |                         `SetParent(MObject parent)`                        |
-|       `Children={}`       |                               List of objects that have the object as a parent.                              |                                                                            |
-|  ~~`BlockEvents=false`~~  |                                          Blocks events from firing.                                          | Just change the property directly (`MObject.BlockEvents =  true or false`) |
+|      `Name:string="object"`      |                                                 Object name.                                                 |                           `SetName(string name)`                           |
+| `ClassName:string="MObject"` |                                                 Object class.                                                |                                                                            |
+|         `OBJID:number=0`         | A number used to identify the object, so that the internal code doesn't have to compare tables all the time. |                                                                            |
+|        `Parent:MObject={}`        |                   Object parent. To set the parent to nothing, run `MObject:SetParent({})`.                  |                         `SetParent(MObject parent)`                        |
+|       `Children:{MObject}={}`       |                               List of objects that have the object as a parent.                              |                                                                            |
+|  ~~`BlockEvents:boolean=false`~~  |                                          Blocks events from firing.                                          | Just change the property directly (`MObject.BlockEvents =  true or false`) |
 
 _**PROTIP:** Objects are just tables. To create a custom property, simply just run `MObject["propertyName"] = propertyValue`, and to call it run `MObject.propertyName`_
 
 ### Functions
 |                Function                |                                Description                               |
 |:--------------------------------------:|:------------------------------------------------------------------------:|
-|         `Init(MObject parent)`         |                  Creates a new `MObject` and returns it.                 |
+|         `Init(MObject parent={})`      |                  Creates a new `MObject` and returns it.                 |
 |       `FireEvent(Instance event)`      |         Fires an event applying the `MObject.BlockEvents` filter.        |
 |               `Destroy()`              |                           Destroys the object.                           |
 |              ~~`Clone()`~~             |                     Clones the object and returns it.                    |
@@ -78,12 +78,23 @@ screen:AddWidget(widget) -- add widget to screen
 ### Properties
 |        Property       |                                                                                    Description                                                                                   |             Associated function            |
 |:---------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------:|
-|    `Name="screen"`    |                                                See [MObject's properties](https://github.com/MatusGuy/Mt/wiki/API-docs#properties)                                               |                    <---                    |
-| `ClassName="MScreen"` |                                                                                        ^^^                                                                                       |                                            |
-|      ~~`ScrX=1`~~     |                                                                            i forgot what this was for                                                                            |                                            |
-|      ~~`ScrY=1`~~     |                                                                                        ^^^                                                                                       |                                            |
-|      `Player=nil`     |                                            The player that can see the [MScreen](https://github.com/MatusGuy/Mt/wiki/API-docs#mscreen)                                           |                                            |
-|    `ScreenGui=nil`    |                                         The ScreenGui object used by the [MScreen](https://github.com/MatusGuy/Mt/wiki/API-docs#mscreen)                                         |                                            |
-|      `Widgets={}`     | List of all widget's OBJIDs in the [MScreen](https://github.com/MatusGuy/Mt/wiki/API-docs#mscreen). To get all the widget objects instead of OBJIDs, run `MScreen:GetWidgets()`. | `AddWidget(widget)`/`RemoveWidget(widget)` |
+|    `Name:string="screen"`    |                                                See [MObject's properties](https://github.com/MatusGuy/Mt/wiki/API-docs#properties)                                               |                    <---                    |
+| `ClassName:string="MScreen"` |                                                                                        ^^^                                                                                       |                                            |
+|      ~~`ScrX:number=1`~~     |                                                                            i forgot what this was for                                                                            |                                            |
+|      ~~`ScrY:number=1`~~     |                                                                                        ^^^                                                                                       |                                            |
+|      `Player:Player=nil`     |                                            The player that can see the [MScreen](https://github.com/MatusGuy/Mt/wiki/API-docs#mscreen)                                           |                                            |
+|    `ScreenGui:ScreenGui=nil`    |                                         The ScreenGui object used by the [MScreen](https://github.com/MatusGuy/Mt/wiki/API-docs#mscreen)                                         |                                            |
+|      `Widgets:{MWidget}={}`     | List of all widget's OBJIDs in the [MScreen](https://github.com/MatusGuy/Mt/wiki/API-docs#mscreen). To get all the widget objects instead of OBJIDs, run `MScreen:GetWidgets()`. | `AddWidget(widget)`/`RemoveWidget(widget)` |
 
 ### Functions
+|                            Function                            |                                              Description                                             |
+|:--------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------:|
+| `Init(Player plr=game.Players.LocalPlayer, MObject parent={})` | Creates and returns a new `MScreen` object. `plr` is the player that can see the GUI on that screen. |
+|                     `SetName(string name)`                     |                       Changes names for the object and the screen's ScreenGui.                       |
+|                   `AddWidget(MWidget widget)`                  |                        Adds a widget to the screen so that it becomes visible.                       |
+|               ~~`RemoveWidget(MWidget widget)`~~               |                                   Removes a widget from the screen.                                  |
+|                    `GetWidgets(): {MWidget}`                   |                                  Returns all widgets in the screen.                                  |
+|                   `GetScreenSize(): Vector2`                   |       Returns screen size in pixels. **`MWidget.ScreenGui.IgnoreGuiInset` affects this value**       |
+|                   `GetScreenWidth(): number`                   |                 Uses `MScreen:GetScreenSize()` to get the X value of the screen size.                |
+|                   `GetScreenHeight(): number`                  |                 Uses `MScreen:GetScreenSize()` to get the Y value of the screen size.                |
+|              `SetOverrideTopbar(boolean override)`             |                       Changes `MScreen.ScreenGui.IgnoreGuiInset` to `override`                       |
