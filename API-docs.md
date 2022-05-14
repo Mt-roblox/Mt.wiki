@@ -4,7 +4,7 @@ Here you can find all about Mt objects and their composition
 - [MObject](https://github.com/MatusGuy/Mt/wiki/API-docs#mobject)
   - [MRobloxInstance](https://github.com/MatusGuy/Mt/wiki/API-docs#mrobloxinstance)
   - [MScreen](https://github.com/MatusGuy/Mt/wiki/API-docs#mscreen)
-    - MWindowManager
+    - [MWindowManager](https://github.com/Mt-roblox/Mt/wiki/API-docs#mwindowmanager)
   - MWidget
     - MWindow
   - MWindowResizeRegion
