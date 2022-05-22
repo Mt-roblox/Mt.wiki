@@ -7,6 +7,7 @@ Here you can find all about Mt objects and their composition
     - [MWindowManager](https://github.com/Mt-roblox/Mt/wiki/API-docs#mwindowmanager)
   - MWidget
     - MWindow
+    - MProgressBar
   - MWindowResizeRegion
 
 ***
