@@ -8,7 +8,6 @@ Here you can find all about Mt objects and their composition
   - MWidget
     - MWindow
     - MProgressBar
-    - MSlider
   - MWindowResizeRegion
 
 ***
